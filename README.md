@@ -257,8 +257,8 @@ def print_policy(policy):
         [action_symbols[action] for action in policy]
     ).reshape(4, 4)
 
-    print("Name:Jothi Ganesh P         ")
-    print("Register Number: 212224240065    ")
+    print("Name:Jaihari S      ")
+    print("Register Number: 212225230109  ")
 
     print("\nLearned Policy:")
     print(policy_grid)
@@ -331,7 +331,8 @@ Final Q-table:
 Estimated State-Value Function:
 
 
-<img width="705" height="183" alt="image" src="https://github.com/user-attachments/assets/9cdfde72-6273-4697-95e2-7dd38b3fe10b" />
+<img width="717" height="143" alt="image" src="https://github.com/user-attachments/assets/c46ee659-51a5-4bab-ad80-6a57894feb20" />
+<img width="350" height="62" alt="image" src="https://github.com/user-attachments/assets/2cb3f12a-96bf-4e54-a06c-5fc12591c752" />
 
 
 
